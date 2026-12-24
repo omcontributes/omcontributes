@@ -1,20 +1,21 @@
 
+ <h1 align="center">Hi 👋, I'm Om Amrale</h1>
 
-\<h1 align="center">Hi 👋, I'm Om Amrale\</h1>
+<h3 align="center">Software Developer | Java & Spring Boot</h3>
 
-\<h3 align="center">Software Developer | Java & Spring Boot \</h3>
-
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=550&lines=Passionate+Software+Developer;Learning+Python;Practicing+Data+Structures+%26+Algorithms;Building+My+Programming+Skills](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&center=true\&vCenter=true\&width=550\&lines=Passionate+Software+Developer;Learning+Python;Practicing+Data+Structures+%26+Algorithms;Building+My+Programming+Skills)" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=550&lines=Passionate+Software+Developer;Learning+Python;Building+My+Programming+Skills;Exploring+New+Technologies" />
+</p>
 
 ---
 
 ### 👨‍💻 About Me
 
-Hello! I'm **Om Amrale**, a passionate software developer interested in programming and problem-solving.
+Hello! I'm **Om Amrale**, a passionate software developer interested in programming and software development.
 
 - 💻 Completed learning C, C++, Java, JavaScript, HTML, CSS and Spring Boot.
 - 🌱 Currently learning **Python**.
-- 🧠 Practicing **Data Structures and Algorithms (DSA)**.
+- 🧠 Practicing **Data Structures and Algorithms**.
 - 🚀 Interested in software development and building real-world projects.
 - 📍 Based in India.
 - 🎯 Always learning and improving my coding skills.
@@ -23,15 +24,21 @@ Hello! I'm **Om Amrale**, a passionate software developer interested in programm
 
 **Programming Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,java,js,python](https://skillicons.dev/icons?i=c,cpp,java,js,python)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,python" />
+</p>
 
 **Web Development & Frameworks**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,spring](https://skillicons.dev/icons?i=html,css,spring)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,spring" />
+</p>
 
 **Tools**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ### 📚 Currently Learning
 
@@ -42,10 +49,10 @@ Hello! I'm **Om Amrale**, a passionate software developer interested in programm
 
 ### 🎯 My Learning Goals
 
-- Strengthen DSA concepts.
 - Improve problem-solving skills.
 - Build projects using Java and Spring Boot.
 - Explore Python development.
+- Strengthen programming concepts.
 - Become a better software developer.
 
 ### 🚀 My Repositories
@@ -60,18 +67,26 @@ Explore my projects and coding practice:
 
 ### 📊 GitHub Stats
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=omcontributes\&show_icons=true\&theme=github_dark\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&theme=github_dark&hide_border=true" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=omcontributes&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=omcontributes\&theme=github-dark-blue\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=omcontributes&theme=github-dark-blue&hide_border=true" />
+</p>
 
 ### 🔗 Connect With Me
 
-\<p>   \<a href="[https://github.com/omcontributes](https://github.com/omcontributes)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/omcontributes">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>💡 Learn | Code | Practice | Repeat\</b>
-&#x20; \<br/>
-&#x20; ⭐ Thanks for visiting my GitHub Profile!
-\</p>
+<p align="center">
+  <b>💡 Learn | Code | Build | Repeat</b>
+  <br/>
+  ⭐ Thanks for visiting my GitHub Profile!
+</p>
