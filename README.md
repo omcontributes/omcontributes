@@ -1,14 +1,13 @@
 
-
-<div align="center">
+ <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:483D8B,100:00C9FF&height=250&section=header&text=Om%20Amrale&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20Python%20Developer&descSize=17&descAlignY=60&descColor=FFFFFF&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Passionate+Software+Developer;Java+%26+Spring+Boot;Exploring+Python+Development;Building+Real+World+Projects;Learn+%7C+Code+%7C+Build" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=334155&center=true&vCenter=true&width=650&lines=Passionate+Software+Developer;Java+%26+Spring+Boot;Exploring+Python+Development;Building+Real+World+Projects;Learn+%7C+Code+%7C+Build" alt="Typing SVG" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=omcontributes&label=Profile%20Views&color=483D8B&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=omcontributes&label=Profile%20Views&color=483D8B&style=for-the-badge" />
 
 </div>
 
@@ -89,13 +88,17 @@ Explore my projects and coding practice:
 
 <div align="center">
 
+### 📈 GitHub Stats
+
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=omcontributes&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+### 🔥 GitHub Streak
 
-<br/><br/>
+<img height="180" src="https://streak-stats.demolab.com/?user=omcontributes&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omcontributes&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+### 💻 Most Used Languages
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omcontributes&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
 </div>
 
