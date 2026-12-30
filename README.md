@@ -1,9 +1,12 @@
 
 
 
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10002B,100:4361EE&height=220&section=header&text=Om%20Amrale&fontSize=50&fontColor=FFFFFF&animation=fadeIn&desc=Software%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20Python%20Developer&descSize=16&descAlignY=75" width="100%" alt="Om Amrale Header"/>
+<img src="https://placehold.co/1200x220/10002B/FFFFFF/png?text=OM+AMRALE" width="100%" alt="Om Amrale"/>
+
+<h3>Software Developer | Java & Spring Boot | Python Developer</h3>
 
 </div>
 
@@ -77,30 +80,6 @@ Explore my projects and coding practice:
 | 🎮 [PokeVerse](https://github.com/omcontributes/PokeVerse) | Project repository |
 | 🌐 [Website-using-HTML-and-CSS](https://github.com/omcontributes/Website-using-HTML-and-CSS) | HTML and CSS website |
 | 📘 [Delta-demo](https://github.com/omcontributes/Delta-demo) | Learning and demo repository |
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-### 📈 GitHub Stats
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=omcontributes&theme=tokyonight" width="90%" alt="GitHub Statistics"/>
-
-<br/><br/>
-
-### 🔥 GitHub Streak
-
-<img src="https://streak-stats.demolab.com/?user=omcontributes&theme=tokyonight&hide_border=true" width="90%" alt="GitHub Streak"/>
-
-<br/><br/>
-
-### 💻 Most Used Languages
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=omcontributes&theme=tokyonight" width="90%" alt="Most Used Languages"/>
-
-</div>
 
 ---
 
