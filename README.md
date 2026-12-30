@@ -1,13 +1,13 @@
 
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:483D8B,100:00C9FF&height=250&section=header&text=Om%20Amrale&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20Python%20Developer&descSize=17&descAlignY=60&descColor=FFFFFF&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B061B,30:30205C,65:245B9E,100:18C8E8&height=230&section=header&text=Om%20Amrale&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20Python%20Developer&descSize=17&descAlignY=60&descColor=FFFFFF&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=334155&center=true&vCenter=true&width=650&lines=Passionate+Software+Developer;Java+%26+Spring+Boot;Exploring+Python+Development;Building+Real+World+Projects;Learn+%7C+Code+%7C+Build" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Passionate+Software+Developer;Java+%26+Spring+Boot;Exploring+Python+Development;Building+Real+World+Projects;Learn+%7C+Code+%7C+Build" alt="Typing SVG" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=omcontributes&label=Profile%20Views&color=483D8B&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=omcontributes&label=PROFILE+VIEWS&color=18C8E8&labelColor=30205C&style=for-the-badge" />
 
 </div>
 
@@ -32,19 +32,19 @@ Hello! I'm **Om Amrale**, a passionate developer interested in programming, soft
 ### 💻 Programming Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python" alt="Programming Languages" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python" alt="Programming Languages"/>
 </p>
 
 ### 🌐 Web Development & Frameworks
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,spring" alt="Web Development and Frameworks" />
+<img src="https://skillicons.dev/icons?i=html,css,spring" alt="Web Development and Frameworks"/>
 </p>
 
 ### ⚙️ Tools & Technologies
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools and Technologies" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools and Technologies"/>
 </p>
 
 ---
@@ -90,15 +90,15 @@ Explore my projects and coding practice:
 
 ### 📈 GitHub Stats
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&hide_border=true&bg_color=0B1020&title_color=8B5CF6&text_color=E5E7EB&icon_color=18C8E8&rank_icon=github" alt="GitHub Statistics"/>
 
 ### 🔥 GitHub Streak
 
-<img height="180" src="https://streak-stats.demolab.com/?user=omcontributes&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img width="65%" src="https://streak-stats.demolab.com/?user=omcontributes&hide_border=true&background=0B1020&ring=8B5CF6&fire=18C8E8&currStreakLabel=8B5CF6&sideLabels=E5E7EB&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
 
 ### 💻 Most Used Languages
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omcontributes&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omcontributes&layout=compact&hide_border=true&bg_color=0B1020&title_color=8B5CF6&text_color=E5E7EB" alt="Most Used Languages"/>
 
 </div>
 
@@ -109,7 +109,7 @@ Explore my projects and coding practice:
 <div align="center">
 
 <a href="https://github.com/omcontributes">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=18C8E8" alt="GitHub"/>
 </a>
 
 </div>
@@ -126,5 +126,4 @@ Explore my projects and coding practice:
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:483D8B,100:00C9FF&height=120&section=footer" />
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B061B,30:30205C,65:245B9E,100:18C8E8&height=150&section=footer" />
