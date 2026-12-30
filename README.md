@@ -1,13 +1,16 @@
 
- <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B061B,30:30205C,65:245B9E,100:18C8E8&height=230&section=header&text=Om%20Amrale&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20Python%20Developer&descSize=17&descAlignY=60&descColor=FFFFFF&animation=fadeIn" />
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Passionate+Software+Developer;Java+%26+Spring+Boot;Exploring+Python+Development;Building+Real+World+Projects;Learn+%7C+Code+%7C+Build" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B061B,40:30205C,75:245B9E,100:18C8E8&height=230&section=header&text=Om%20Amrale&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20Python%20Developer&descSize=17&descAlignY=60&descColor=FFFFFF" alt="Om Amrale"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Passionate+Software+Developer;Java+%26+Spring+Boot;Exploring+Python+Development;Building+Real+World+Projects;Learn+%7C+Code+%7C+Build" alt="Typing SVG"/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=omcontributes&label=PROFILE+VIEWS&color=18C8E8&labelColor=30205C&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=omcontributes&label=PROFILE+VIEWS&color=18C8E8&labelColor=30205C&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
@@ -90,15 +93,19 @@ Explore my projects and coding practice:
 
 ### 📈 GitHub Stats
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&hide_border=true&bg_color=0B1020&title_color=8B5CF6&text_color=E5E7EB&icon_color=18C8E8&rank_icon=github" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&theme=github_dark&hide_border=true&bg_color=0B1020&title_color=8B5CF6&text_color=E5E7EB&icon_color=18C8E8&rank_icon=github" alt="GitHub Statistics"/>
+
+<br/><br/>
 
 ### 🔥 GitHub Streak
 
-<img width="65%" src="https://streak-stats.demolab.com/?user=omcontributes&hide_border=true&background=0B1020&ring=8B5CF6&fire=18C8E8&currStreakLabel=8B5CF6&sideLabels=E5E7EB&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
+<img width="65%" src="https://streak-stats.demolab.com/?user=omcontributes&theme=dark&hide_border=true&background=0B1020&ring=8B5CF6&fire=18C8E8&currStreakLabel=8B5CF6&sideLabels=E5E7EB&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
+
+<br/><br/>
 
 ### 💻 Most Used Languages
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omcontributes&layout=compact&hide_border=true&bg_color=0B1020&title_color=8B5CF6&text_color=E5E7EB" alt="Most Used Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omcontributes&layout=compact&theme=github_dark&hide_border=true&bg_color=0B1020&title_color=8B5CF6&text_color=E5E7EB" alt="Most Used Languages"/>
 
 </div>
 
@@ -126,4 +133,4 @@ Explore my projects and coding practice:
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B061B,30:30205C,65:245B9E,100:18C8E8&height=150&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B061B,40:30205C,75:245B9E,100:18C8E8&height=150&section=footer" alt="Footer Wave"/>
