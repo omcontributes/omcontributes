@@ -2,13 +2,17 @@
 
 <div align="center">
 
-<!-- TOP FULL RECTANGLE BANNER -->
+<h1>Om Amrale</h1>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:10002B,35:3C096C,70:4361EE,100:00D4FF&height=230&section=header&text=Om%20Amrale&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20Python%20Developer&descSize=18&descAlignY=65&descColor=FFFFFF" alt="Om Amrale"/>
+<p>
+  <img src="https://img.shields.io/badge/Software_Developer-30205C?style=for-the-badge&labelColor=10002B" alt="Software Developer"/>
+  <img src="https://img.shields.io/badge/Java_%26_Spring_Boot-4361EE?style=for-the-badge&labelColor=10002B" alt="Java and Spring Boot"/>
+  <img src="https://img.shields.io/badge/Python_Developer-00A6D6?style=for-the-badge&labelColor=10002B" alt="Python Developer"/>
+</p>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=omcontributes&label=PROFILE+VIEWS&color=00D4FF&labelColor=3C096C&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=omcontributes&label=PROFILE+VIEWS&color=00D4FF&labelColor=30205C&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
@@ -91,7 +95,7 @@ Explore my projects and coding practice:
 
 ### 📈 GitHub Stats
 
-<img width="90%" src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
 <br/><br/>
 
@@ -123,7 +127,7 @@ Explore my projects and coding practice:
 
 <div align="center">
 
-### 💡 Learn | Code | Build | Repeat
+<h2>💡 Learn | Code | Build | Repeat</h2>
 
 **Thanks for visiting my GitHub Profile!** ❤️
 
@@ -131,6 +135,10 @@ Explore my projects and coding practice:
 
 </div>
 
-<!-- BOTTOM FULL RECTANGLE BANNER -->
+<hr/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:10002B,35:3C096C,70:4361EE,100:00D4FF&height=100&section=footer" alt="Footer Banner"/>
+<div align="center">
+
+<img src="https://img.shields.io/badge/KEEP_LEARNING-10002B?style=for-the-badge&labelColor=3C096C" alt="Keep Learning"/>
+
+</div>
