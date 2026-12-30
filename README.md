@@ -2,15 +2,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,50:3C096C,100:00D4FF&height=250&section=header&text=Om%20Amrale&fontSize=65&fontColor=FFFFFF" alt="Om Amrale"/>
+<!-- TOP FULL RECTANGLE BANNER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:10002B,35:3C096C,70:4361EE,100:00D4FF&height=230&section=header&text=Om%20Amrale&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20Python%20Developer&descSize=18&descAlignY=65&descColor=FFFFFF" alt="Om Amrale"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&color=8B5CF6&center=true&vCenter=true&width=650&lines=Software+Developer;Java+%26+Spring+Boot;Python+Developer;Building+Real+World+Projects" alt="Developer"/>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=omcontributes&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=omcontributes&label=PROFILE+VIEWS&color=00D4FF&labelColor=3C096C&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
@@ -32,30 +30,33 @@ Hello! I'm **Om Amrale**, a passionate developer interested in programming, soft
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python"/>
+### 💻 Programming Languages
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python" alt="Programming Languages"/>
 </p>
 
-### Web Development & Frameworks
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,spring"/>
+### 🌐 Web Development & Frameworks
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,spring" alt="Web Development and Frameworks"/>
 </p>
 
-### Tools & Technologies
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+### ⚙️ Tools & Technologies
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools and Technologies"/>
 </p>
 
 ---
 
 ## 📚 Currently Learning
 
-- Python Programming
-- Data Structures and Algorithms
-- Problem Solving
-- Programming Logic
-- Building Practical Projects
+- 🐍 Python Programming
+- 🧠 Data Structures and Algorithms
+- 💡 Problem Solving
+- ⚡ Improving Programming Logic
+- 🚀 Building Practical Projects
 
 ---
 
@@ -71,6 +72,8 @@ Hello! I'm **Om Amrale**, a passionate developer interested in programming, soft
 ---
 
 ## 🚀 My Featured Repositories
+
+Explore my projects and coding practice:
 
 | Repository | Description |
 |:---|:---|
@@ -88,19 +91,19 @@ Hello! I'm **Om Amrale**, a passionate developer interested in programming, soft
 
 ### 📈 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&theme=tokyonight&hide_border=true" width="90%" alt="GitHub Stats"/>
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
 
 <br/><br/>
 
 ### 🔥 GitHub Streak
 
-<img src="https://streak-stats.demolab.com/?user=omcontributes&theme=tokyonight&hide_border=true" width="90%" alt="GitHub Streak"/>
+<img width="90%" src="https://streak-stats.demolab.com/?user=omcontributes&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 <br/><br/>
 
 ### 💻 Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omcontributes&layout=compact&theme=tokyonight&hide_border=true" width="70%" alt="Most Used Languages"/>
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omcontributes&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
 </div>
 
@@ -111,7 +114,7 @@ Hello! I'm **Om Amrale**, a passionate developer interested in programming, soft
 <div align="center">
 
 <a href="https://github.com/omcontributes">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 </div>
@@ -128,5 +131,6 @@ Hello! I'm **Om Amrale**, a passionate developer interested in programming, soft
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,50:3C096C,100:00D4FF&height=150&section=footer" alt="Footer"/>
+<!-- BOTTOM FULL RECTANGLE BANNER -->
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:10002B,35:3C096C,70:4361EE,100:00D4FF&height=100&section=footer" alt="Footer Banner"/>
