@@ -1,18 +1,25 @@
 
 
+
 <div align="center">
+
+<table width="100%">
+<tr>
+<td align="center" bgcolor="#10002B">
 
 <h1>Om Amrale</h1>
 
 <p>
-  <img src="https://img.shields.io/badge/Software_Developer-30205C?style=for-the-badge&labelColor=10002B" alt="Software Developer"/>
-  <img src="https://img.shields.io/badge/Java_%26_Spring_Boot-4361EE?style=for-the-badge&labelColor=10002B" alt="Java and Spring Boot"/>
-  <img src="https://img.shields.io/badge/Python_Developer-00A6D6?style=for-the-badge&labelColor=10002B" alt="Python Developer"/>
+Software Developer
+&nbsp; | &nbsp;
+Java & Spring Boot
+&nbsp; | &nbsp;
+Python Developer
 </p>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=omcontributes&label=PROFILE+VIEWS&color=00D4FF&labelColor=30205C&style=for-the-badge" alt="Profile Views"/>
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -95,19 +102,19 @@ Explore my projects and coding practice:
 
 ### 📈 GitHub Stats
 
-<img width="90%" src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=omcontributes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="95%" alt="GitHub Statistics"/>
 
 <br/><br/>
 
 ### 🔥 GitHub Streak
 
-<img width="90%" src="https://streak-stats.demolab.com/?user=omcontributes&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com/?user=omcontributes&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Streak"/>
 
 <br/><br/>
 
 ### 💻 Most Used Languages
 
-<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omcontributes&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omcontributes&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="70%" alt="Most Used Languages"/>
 
 </div>
 
